@@ -1,0 +1,48 @@
+;------------------------------
+;    Asamiya Athena by Chloe
+;	   KOF2002
+;-----------------------------
+;     Athena public Beta 7
+;-----------------------------
+;      August 29th 2004
+;-----------------------------
+
+
+[Info]
+Name = "Asamiya Athena"
+DisplayName = "Athena"
+VersionDate = 14,06,2003
+MugenVersion = 14,01,2001
+Author = "Chloe"
+Pal.Defaults = 1,2,3,7,10
+
+[Files]
+cmd = athena.cmd
+cns = athena.cns
+st = athena.cns
+st2 = athena-n.cns
+st3 = athena-s.cns
+st4 = athena-h.cns
+st5 = ai.cns
+stcommon = common1.cns
+sprite = athena.sff
+anim = athena.air
+sound = athena.snd
+
+;palettes
+pal1 = pal\athena.act	     ;default pal in KOF2K2
+pal2 = pal\athena2.act	     ;2nd pal in KOF2K2
+pal3 = pal\white.act	     ;made by me
+pal4 = pal\fake.act          ;This is not a SS palette :D
+pal5 = pal\brazil.act        ;Ultra Rox muito bom palette, thanks to Orochi KOF97
+pal6 = pal\dutch.act         ;requested by Junior Chillage
+pal7 = pal\athena.act	     
+pal8 = pal\cuteathena.act    ;made by Jorge H. Campos
+pal9 = pal\lain.act          ;made by Lain
+pal10 = pal\white.act	     
+pal11 = pal\fake.act         
+pal12 = pal\brazil.act       
+
+[Arcade]
+intro.storyboard =
+ending.storyboard = 
